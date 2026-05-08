@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Ferrofluid Clock</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #ffffff; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+    #__bundler_loading { position: fixed; bottom: 20px; right: 20px; font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; color: #666; background: #fff; padding: 8px 14px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); z-index: 10000; }
+    #__bundler_thumbnail { position: fixed; inset: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; z-index: 9999; }
+    #__bundler_thumbnail svg { width: 100%; height: 100%; object-fit: contain; }
+    #__bundler_placeholder { color: #999; font-size: 14px; }
+  </style>
+  <noscript>
+    <style>#__bundler_loading { display: none; }</style>
+    <div style="position:fixed;bottom:12px;left:12px;font:13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:#999;background:rgba(255,255,255,0.9);padding:6px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.08);z-index:10000;">
+      This page requires JavaScript to display.
+    </div>
+  </noscript>
+</head>
+<body>
+  <div id="__bundler_thumbnail">
+    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+      <g fill="#0a0a0a">
+        <!-- 8 8 : 8 8 : 8 8 schematic blob digits -->
+        <g transform="translate(120,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <g transform="translate(260,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <circle cx="400" cy="320" r="14"></circle>
+        <circle cx="400" cy="440" r="14"></circle>
+        <g transform="translate(450,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <g transform="translate(590,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <circle cx="730" cy="320" r="14"></circle>
+        <circle cx="730" cy="440" r="14"></circle>
+        <g transform="translate(780,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <g transform="translate(920,260)">
+          <rect x="0" y="0" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="120" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="240" width="80" height="20" rx="10"></rect>
+          <rect x="0" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="10" width="20" height="120" rx="10"></rect>
+          <rect x="0" y="130" width="20" height="120" rx="10"></rect>
+          <rect x="60" y="130" width="20" height="120" rx="10"></rect>
+        </g>
+        <rect x="490" y="640" width="220" height="40" rx="20"></rect>
+      </g>
+    </svg>
+  </div>
+  <div id="__bundler_loading">Unpacking...</div>
+
+  <script>
+    
+document.addEventListener('DOMContentLoaded', async function() {
+  const loading = document.getElementById('__bundler_loading');
+  function setStatus(msg) { if (loading) loading.textContent = msg; }
+
+  // Error sink persists across replaceWith since it's on window, not the DOM.
+  window.addEventListener('error', function(e) {
+    var p = document.body || document.documentElement;
+    var d = document.getElementById('__bundler_err') || p.appendChild(document.createElement('div'));
+    d.id = '__bundler_err';
+    d.style.cssText = 'position:fixed;bottom:12px;left:12px;right:12px;font:12px/1.4 ui-monospace,monospace;background:#2a1215;color:#ff8a80;padding:10px 14px;border-radius:8px;border:1px solid #5c2b2e;z-index:99999;white-space:pre-wrap;max-height:40vh;overflow:auto';
+    d.textContent = (d.textContent ? d.textContent + String.fromCharCode(10) : '') +
+      '[bundle] ' + (e.message || e.type) +
+      (e.filename ? ' (' + e.filename.slice(0, 60) + ':' + e.lineno + ')' : '');
+  }, true);
+
+  try {
+    const manifestEl = document.querySelector('script[type="__bundler/manifest"]');
+    const templateEl = document.querySelector('script[type="__bundler/template"]');
+    if (!manifestEl || !templateEl) {
+      setStatus('Error: missing bundle data');
+      console.error('[bundler] Missing script tags — manifestEl:', !!manifestEl, 'templateEl:', !!templateEl);
+      return;
+    }
+
+    const manifest = JSON.parse(manifestEl.textContent);
+    let template = JSON.parse(templateEl.textContent);
+
+    const uuids = Object.keys(manifest);
+    setStatus('Unpacking ' + uuids.length + ' assets...');
+
+    const blobUrls = {};
+    await Promise.all(uuids.map(async (uuid) => {
+      const entry = manifest[uuid];
+      try {
+        const binaryStr = atob(entry.data);
+        const bytes = new Uint8Array(binaryStr.length);
+        for (let i = 0; i < binaryStr.length; i++) bytes[i] = binaryStr.charCodeAt(i);
+
+        let finalBytes = bytes;
+        if (entry.compressed) {
+          if (typeof DecompressionStream !== 'undefined') {
+            const ds = new DecompressionStream('gzip');
+            const writer = ds.writable.getWriter();
+            const reader = ds.readable.getReader();
+            writer.write(bytes);
+            writer.close();
+            const chunks = [];
+            let totalLen = 0;
+            while (true) {
+              const { done, value } = await reader.read();
+              if (done) break;
+              chunks.push(value);
+              totalLen += value.length;
+            }
+            finalBytes = new Uint8Array(totalLen);
+            let offset = 0;
+            for (const chunk of chunks) { finalBytes.set(chunk, offset); offset += chunk.length; }
+          } else {
+            console.warn('DecompressionStream not available, asset ' + uuid + ' may not render');
+          }
+        }
+
+        blobUrls[uuid] = URL.createObjectURL(new Blob([finalBytes], { type: entry.mime }));
+      } catch (err) {
+        console.error('Failed to decode asset ' + uuid + ':', err);
+        blobUrls[uuid] = URL.createObjectURL(new Blob([], { type: entry.mime }));
+      }
+    }));
+
+    const extResEl = document.querySelector('script[type="__bundler/ext_resources"]');
+    const extResources = extResEl ? JSON.parse(extResEl.textContent) : [];
+    const resourceMap = {};
+    for (const entry of extResources) {
+      if (blobUrls[entry.uuid]) resourceMap[entry.id] = blobUrls[entry.uuid];
+    }
+
+    setStatus('Rendering...');
+    for (const uuid of uuids) template = template.split(uuid).join(blobUrls[uuid]);
+
+    // Strip integrity + crossorigin — blob URLs from a file:// document inherit
+    // a null origin, so crossorigin forces a CORS fetch that SRI then rejects.
+    // The manifest bytes are ours; SRI protects against CDN compromise, not this.
+    template = template.replace(/\s+integrity="[^"]*"/gi, '').replace(/\s+crossorigin="[^"]*"/gi, '');
+
+    const resourceScript = '<script>window.__resources = ' +
+      JSON.stringify(resourceMap).split('</' + 'script>').join('<\\/' + 'script>') +
+      ';</' + 'script>';
+    // Inject after <head> so the DOCTYPE stays first; prepending the script
+    // would push the parser into quirks mode. DOMParser always emits a <head>
+    // (synthesizing one if the source HTML omitted it) but may carry
+    // attributes through, so match the full opening tag. slice() rather than
+    // replace() keeps us clear of $-pattern substitution in resourceScript.
+    const headOpen = template.match(/<head[^>]*>/i);
+    if (headOpen) {
+      const i = headOpen.index + headOpen[0].length;
+      template = template.slice(0, i) + resourceScript + template.slice(i);
+    }
+
+    // Parse the template and swap the root element. Scripts inserted via
+    // DOMParser/replaceWith are inert per spec — re-create each with
+    // createElement so they execute, awaiting onload for src scripts to
+    // preserve ordering (React before ReactDOM before Babel before text/babel).
+    const doc = new DOMParser().parseFromString(template, 'text/html');
+    document.documentElement.replaceWith(doc.documentElement);
+    const dead = Array.from(document.scripts);
+    for (const old of dead) {
+      const s = document.createElement('script');
+      for (const a of old.attributes) s.setAttribute(a.name, a.value);
+      s.textContent = old.textContent;
+      // text/babel scripts with a src: fetch and inline. transformScriptTags
+      // does XHR against the src, but blob:null/ from a file:// origin is
+      // silently dropped. Inlining makes it a plain inline babel script,
+      // which transformScriptTags handles unconditionally.
+      if ((s.type === 'text/babel' || s.type === 'text/jsx') && s.src) {
+        const r = await fetch(s.src);
+        s.textContent = await r.text();
+        s.removeAttribute('src');
+      }
+      const p = s.src ? new Promise(function(r) { s.onload = s.onerror = r; }) : null;
+      old.replaceWith(s);
+      if (p) await p;
+    }
+    // Babel standalone auto-transforms type=text/babel on DOMContentLoaded,
+    // which fired before we swapped the document. Trigger manually if present.
+    if (window.Babel && typeof window.Babel.transformScriptTags === 'function') {
+      window.Babel.transformScriptTags();
+    }
+  } catch (err) {
+    setStatus('Error unpacking: ' + err.message);
+    console.error('Bundle unpack error:', err);
+  }
+});
+
+  </script>
+
+  <script type="__bundler/manifest">
+{}
+  </script>
+
+  <script type="__bundler/ext_resources">
+[]
+  </script>
+
+  <script type="__bundler/template">
+"<!DOCTYPE html>\n<html lang=\"en\"><head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Ferrofluid Clock<\u002Ftitle>\n<style>\n  * { box-sizing: border-box; }\n  html, body {\n    margin: 0; padding: 0;\n    width: 100%; height: 100%;\n    background: #ffffff;\n    overflow: hidden;\n    font-family: ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, monospace;\n    color: #0d0d0d;\n    -webkit-font-smoothing: antialiased;\n    cursor: none;\n  }\n\n  /* corner telemetry */\n  .meta {\n    position: fixed;\n    top: 28px;\n    left: 32px;\n    font-size: 10px;\n    letter-spacing: 0.22em;\n    text-transform: uppercase;\n    color: rgba(0,0,0,0.45);\n    line-height: 1.7;\n    pointer-events: none;\n    user-select: none;\n  }\n  .meta b { font-weight: 600; color: rgba(0,0,0,0.78); letter-spacing: 0.26em; }\n  .meta .dot {\n    display: inline-block; width: 6px; height: 6px;\n    border-radius: 50%; background: #111;\n    margin-right: 8px; vertical-align: 1px;\n    animation: pulse 2.4s ease-in-out infinite;\n  }\n  @keyframes pulse { 0%,100% { opacity: 0.25 } 50% { opacity: 1 } }\n  .meta-r {\n    position: fixed; bottom: 28px; right: 32px;\n    text-align: right; font-size: 10px;\n    letter-spacing: 0.22em; text-transform: uppercase;\n    color: rgba(0,0,0,0.4); line-height: 1.7;\n    pointer-events: none; user-select: none;\n  }\n\n  /* canvas full viewport */\n  .stage {\n    position: fixed; inset: 0;\n    display: grid; place-items: center;\n  }\n  canvas#fluid {\n    position: fixed;\n    inset: 0;\n    width: 100%;\n    height: 100%;\n    filter: url(#goo);\n  }\n\n  /* toggle pill */\n  .toggle-wrap {\n    position: fixed;\n    left: 50%;\n    bottom: 110px;\n    transform: translateX(-50%);\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    gap: 18px;\n  }\n  .toggle {\n    position: relative;\n    display: flex;\n    align-items: center;\n    width: 360px;\n    height: 64px;\n    background: linear-gradient(180deg, #1a1a1a 0%, #050505 60%, #000 100%);\n    border-radius: 999px;\n    box-shadow:\n      0 18px 36px -8px rgba(0,0,0,0.45),\n      0 4px 10px rgba(0,0,0,0.25),\n      inset 0 1px 0 rgba(255,255,255,0.08),\n      inset 0 -1px 0 rgba(0,0,0,0.6);\n    cursor: pointer;\n    user-select: none;\n  }\n  .toggle .label {\n    flex: 1;\n    text-align: center;\n    font-size: 12px;\n    letter-spacing: 0.28em;\n    color: rgba(255,255,255,0.5);\n    transition: color 0.4s ease;\n  }\n  .toggle.solid .label.solid,\n  .toggle.fluid .label.fluid { color: rgba(255,255,255,0.95); }\n  .toggle .knob {\n    position: absolute;\n    left: 50%;\n    top: 50%;\n    transform: translate(-50%, -50%);\n    width: 50px; height: 50px;\n    border-radius: 50%;\n    background: radial-gradient(circle at 35% 28%, #2c2c2c 0%, #0a0a0a 60%, #000 100%);\n    box-shadow:\n      inset 0 1px 0 rgba(255,255,255,0.18),\n      inset 0 -2px 4px rgba(0,0,0,0.8),\n      0 4px 10px rgba(0,0,0,0.5);\n    display: grid; place-items: center;\n  }\n  .toggle .knob svg { width: 22px; height: 22px; opacity: 0.9; }\n  .toggle .divider {\n    position: absolute; top: 18px; bottom: 18px;\n    width: 1px; background: rgba(255,255,255,0.08);\n  }\n  .toggle .divider.l { left: calc(50% - 38px); }\n  .toggle .divider.r { right: calc(50% - 38px); }\n\n  .hint {\n    text-align: center;\n    font-size: 10px;\n    letter-spacing: 0.28em;\n    text-transform: uppercase;\n    color: rgba(0,0,0,0.45);\n    line-height: 1.8;\n    pointer-events: none;\n  }\n\n  /* magnet cylinder cursor */\n  .magnet {\n    position: fixed;\n    pointer-events: none;\n    width: 26px;\n    height: 38px;\n    transform: translate(-50%, -50%);\n    z-index: 60;\n    transition: transform 0.18s cubic-bezier(.2,.7,.2,1);\n  }\n  .magnet .body {\n    position: absolute;\n    inset: 0;\n    border-radius: 50% / 14%;\n    background:\n      linear-gradient(90deg, #050505 0%, #2a2a2a 40%, #1a1a1a 55%, #050505 100%);\n    box-shadow:\n      inset 0 1px 0 rgba(255,255,255,0.18),\n      inset 0 -1px 0 rgba(0,0,0,0.8),\n      0 4px 10px rgba(0,0,0,0.35),\n      0 1px 2px rgba(0,0,0,0.4);\n  }\n  .magnet .top {\n    position: absolute;\n    left: 0; right: 0; top: -1px;\n    height: 8px;\n    border-radius: 50%;\n    background: radial-gradient(ellipse at 35% 30%, #4a4a4a 0%, #1a1a1a 60%, #000 100%);\n    box-shadow: inset 0 1px 0 rgba(255,255,255,0.25);\n  }\n  .magnet .bottom {\n    position: absolute;\n    left: 0; right: 0; bottom: -1px;\n    height: 6px;\n    border-radius: 50%;\n    background: radial-gradient(ellipse at 35% 70%, #1a1a1a 0%, #000 70%);\n  }\n  .magnet .shadow {\n    position: absolute;\n    left: 50%;\n    bottom: -14px;\n    transform: translateX(-50%);\n    width: 30px; height: 8px;\n    background: radial-gradient(ellipse, rgba(0,0,0,0.35), transparent 70%);\n    filter: blur(2px);\n  }\n  .magnet.down { transform: translate(-50%, -45%) scale(0.94); }\n<\u002Fstyle>\n<\u002Fhead>\n<body>\n\n  \n\n  <!-- goo filter merges particles into continuous ferrofluid -->\n  <svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\">\n    <defs>\n      <filter id=\"goo\">\n        <feGaussianBlur in=\"SourceGraphic\" stdDeviation=\"2.4\" result=\"blur\"><\u002FfeGaussianBlur>\n        <feColorMatrix in=\"blur\" mode=\"matrix\" values=\"\n          1 0 0 0 0\n          0 1 0 0 0\n          0 0 1 0 0\n          0 0 0 32 -14\" result=\"goo\"><\u002FfeColorMatrix>\n        <feComposite in=\"SourceGraphic\" in2=\"goo\" operator=\"atop\"><\u002FfeComposite>\n      <\u002Ffilter>\n    <\u002Fdefs>\n  <\u002Fsvg>\n\n  <div class=\"meta\">\n    <span class=\"dot\"><\u002Fspan><b>FERROFLUID 02<\u002Fb><br>\n    Magnetic display · live<br>\n    <span id=\"modeLabel\">FLUID mode<\u002Fspan>\n  <\u002Fdiv>\n  <div class=\"meta-r\">\n    <b>SIM · 60–120 fps<\u002Fb><br>\n    Particles <span id=\"pcount\">—<\u002Fspan> · viscosity <span id=\"visc\">0.86<\u002Fspan><br>\n    Field <span id=\"fstr\">0.00<\u002Fspan>\n  <\u002Fdiv>\n\n  <div class=\"stage\">\n    <canvas id=\"fluid\" style=\"width: 170px; border-color: rgb(220, 29, 29)\"><\u002Fcanvas>\n  <\u002Fdiv>\n\n  <div class=\"toggle-wrap\">\n    <div class=\"toggle fluid\" id=\"toggle\" role=\"button\" aria-label=\"Toggle solid or fluid\">\n      <span class=\"label solid\">SOLID<\u002Fspan>\n      <span class=\"label fluid\" style=\"font-family: ui-monospace; width: 200px\">FLUID<\u002Fspan>\n      <span class=\"divider l\"><\u002Fspan>\n      <span class=\"divider r\"><\u002Fspan>\n      <span class=\"knob\" id=\"knob\">\n        <svg viewBox=\"0 0 24 24\" fill=\"none\">\n          <circle cx=\"12\" cy=\"6\" r=\"2.2\" fill=\"#fff\"><\u002Fcircle>\n          <circle cx=\"12\" cy=\"18\" r=\"2.2\" fill=\"#fff\"><\u002Fcircle>\n          <circle cx=\"6\" cy=\"12\" r=\"2.2\" fill=\"#fff\"><\u002Fcircle>\n          <circle cx=\"18\" cy=\"12\" r=\"2.2\" fill=\"#fff\"><\u002Fcircle>\n          <path d=\"M12 8.2 L12 15.8 M8.2 12 L15.8 12\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\"><\u002Fpath>\n        <\u002Fsvg>\n      <\u002Fspan>\n    <\u002Fdiv>\n    <div class=\"hint\">\n      Click to toggle between solid and fluid<br>\n      Move the magnet to interact\n    <\u002Fdiv>\n  <\u002Fdiv>\n\n  <div class=\"magnet\" id=\"magnet\">\n    <div class=\"shadow\"><\u002Fdiv>\n    <div class=\"body\"><\u002Fdiv>\n    <div class=\"top\"><\u002Fdiv>\n    <div class=\"bottom\"><\u002Fdiv>\n  <\u002Fdiv>\n\n<script>\n(() => {\n  // ───────── seven-segment definitions ─────────\n  // segments: t (top), tl, tr, m (middle), bl, br, b (bottom)\n  const SEG = {\n    '0': ['t','tl','tr','bl','br','b'],\n    '1': ['tr','br'],\n    '2': ['t','tr','m','bl','b'],\n    '3': ['t','tr','m','br','b'],\n    '4': ['tl','tr','m','br'],\n    '5': ['t','tl','m','br','b'],\n    '6': ['t','tl','m','bl','br','b'],\n    '7': ['t','tr','br'],\n    '8': ['t','tl','tr','m','bl','br','b'],\n    '9': ['t','tl','tr','m','br','b'],\n  };\n\n  // segment endpoints in a unit digit cell:\n  //   width 1, height 2 (so segments are nicely rectangular)\n  // Coordinates in the unit space, then scaled to actual digit size.\n  const SEG_ENDPTS = {\n    t:  [[0.05, 0.0],   [0.95, 0.0]],\n    m:  [[0.05, 1.0],   [0.95, 1.0]],\n    b:  [[0.05, 2.0],   [0.95, 2.0]],\n    tl: [[0.0,  0.05],  [0.0,  0.95]],\n    tr: [[1.0,  0.05],  [1.0,  0.95]],\n    bl: [[0.0,  1.05],  [0.0,  1.95]],\n    br: [[1.0,  1.05],  [1.0,  1.95]],\n  };\n\n  // ───────── canvas setup ─────────\n  const canvas = document.getElementById('fluid');\n  const ctx = canvas.getContext('2d');\n  let W = 0, H = 0;\n  const DPR = Math.min(window.devicePixelRatio || 1, 2);\n\n  function sizeCanvas() {\n    W = window.innerWidth;\n    H = window.innerHeight;\n    canvas.width = W * DPR;\n    canvas.height = H * DPR;\n    canvas.style.width = W + 'px';\n    canvas.style.height = H + 'px';\n    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);\n    layoutDigits();\n    if (!particlesBuilt) { buildParticles(); particlesBuilt = true; }\n    rebuildAllTargets();\n  }\n\n  // ───────── digit layout ─────────\n  // digits: HH:MM:SS  →  6 numeric digits + 2 colons (8 cells)\n  let digitW = 0, digitH = 0, gap = 0, colonW = 0;\n  let cellPositions = []; // array of {kind:'digit'|'colon', x, y, w, h}\n  // for each digit cell (kind=digit), we also store its origin\n  // and size. We assign particles to segment targets at runtime.\n\n  // layout slots in order: H, H, :, M, M, :, S, S\n  const SLOTS = ['d','d',':','d','d',':','d','d'];\n\n  function layoutDigits() {\n    // size everything off viewport\n    const targetW = Math.min(W * 0.92, 1600);\n    // 6 digits + 2 colons. Colon is much narrower. Gaps in between.\n    // ratios: digit=1.0, colon=0.25, gap = 0.18\n    const dRatio = 1.0;\n    const cRatio = 0.28;\n    const gRatio = 0.32;\n    const totalRatio =\n      6 * dRatio + 2 * cRatio + 7 * gRatio;\n    const unit = targetW / totalRatio;\n\n    digitW = unit * dRatio;\n    colonW = unit * cRatio;\n    gap = unit * gRatio;\n    digitH = digitW * 2.0;       // tall digits\n    // capped height\n    const maxH = H * 0.62;\n    if (digitH > maxH) {\n      const k = maxH / digitH;\n      digitH *= k; digitW *= k; colonW *= k; gap *= k;\n    }\n\n    const totalW = 6 * digitW + 2 * colonW + 7 * gap;\n    const startX = (W - totalW) / 2;\n    const yMid = H * 0.42;\n    const startY = yMid - digitH / 2;\n\n    cellPositions = [];\n    let x = startX;\n    for (const s of SLOTS) {\n      if (s === 'd') {\n        cellPositions.push({ kind: 'digit', x, y: startY, w: digitW, h: digitH });\n        x += digitW + gap;\n      } else {\n        cellPositions.push({ kind: 'colon', x, y: startY, w: colonW, h: digitH });\n        x += colonW + gap;\n      }\n    }\n  }\n\n  // ───────── particles ─────────\n  // Per segment: N particles distributed evenly + slight perpendicular spread.\n  // Per colon dot: cluster of particles around dot center.\n  // Particles are organized per cell so we can swap targets when digits change.\n\n  const PER_SEG = 60;              // along-segment particles\n  const SEG_THICK_PARTICLES = 0;   // (handled by particle radius + overlap)\n  const PER_DOT = 28;               // colon dot\n\n  // each digit cell has up to 7 segments * PER_SEG particles\n  // colon cell: 2 dots * PER_DOT particles\n  // particles only \"live\" if their segment is currently lit; else they\n  // recede into a small reservoir near the cell so they can re-emerge.\n\n  class P {\n    constructor() {\n      this.x = Math.random() * W;\n      this.y = Math.random() * H;\n      this.vx = 0; this.vy = 0;\n      this.tx = this.x; this.ty = this.y;\n      this.r = 4;\n      this.ph = Math.random() * Math.PI * 2;\n      this.spd = 0.6 + Math.random() * 0.7;\n      this.live = true;       // false = parked in reservoir\n      this.cellIdx = 0;\n    }\n  }\n\n  // particle slot index encoding for each cell:\n  // For digit cell: slots 0..6 are segments t,tl,tr,m,bl,br,b\n  //   each segment has PER_SEG particles → 7 * PER_SEG = 63 per digit\n  // For colon cell: 2 dots * PER_DOT = 14 per colon\n  const SEG_ORDER = ['t','tl','tr','m','bl','br','b'];\n\n  let particles = [];\n  // index particles by cell so we can update targets cleanly\n  let cellParticleIdx = []; // cellParticleIdx[cellIdx] = [particle indices]\n\n  function buildParticles() {\n    particles = [];\n    cellParticleIdx = [];\n    for (let ci = 0; ci < SLOTS.length; ci++) {\n      const cell = cellPositions[ci];\n      const idxs = [];\n      if (cell.kind === 'digit') {\n        for (let s = 0; s < 7; s++) {\n          for (let k = 0; k < PER_SEG; k++) {\n            const p = new P();\n            p.cellIdx = ci;\n            p.segIdx = s;\n            p.kIdx = k;\n            // start at cell center to make initial fly-in nice\n            p.x = cell.x + cell.w / 2;\n            p.y = cell.y + cell.h / 2;\n            particles.push(p);\n            idxs.push(particles.length - 1);\n          }\n        }\n      } else {\n        for (let d = 0; d < 2; d++) {\n          for (let k = 0; k < PER_DOT; k++) {\n            const p = new P();\n            p.cellIdx = ci;\n            p.segIdx = d;       // 0 or 1\n            p.kIdx = k;\n            p.x = cell.x + cell.w / 2;\n            p.y = cell.y + cell.h / 2;\n            particles.push(p);\n            idxs.push(particles.length - 1);\n          }\n        }\n      }\n      cellParticleIdx.push(idxs);\n    }\n    document.getElementById('pcount').textContent = particles.length;\n  }\n  let particlesBuilt = false;\n\n  // ───────── targets ─────────\n  // Set targets for each particle based on what character the cell holds.\n  // For digit cells: each segment's particles spread along segment endpoints.\n  // For inactive segments: particles \"park\" at cell center as small reservoir.\n  // For colon cells: two dots positioned at 0.66h and 1.33h.\n\n  function setDigitTargets(ci, ch) {\n    const cell = cellPositions[ci];\n    const litSet = new Set(SEG[ch] || []);\n    const idxs = cellParticleIdx[ci];\n    // unit space → world conversion: x scales by digit width, y by digit height/2\n    // because endpoints are stored in y-range [0..2]\n    const sx = cell.w;\n    const sy = cell.h / 2;\n    for (let s = 0; s < 7; s++) {\n      const segName = SEG_ORDER[s];\n      const lit = litSet.has(segName);\n      const [a, b] = SEG_ENDPTS[segName];\n      for (let k = 0; k < PER_SEG; k++) {\n        const t = (k + 0.5) / PER_SEG;\n        const ux = a[0] + (b[0] - a[0]) * t;\n        const uy = a[1] + (b[1] - a[1]) * t;\n        const wx = cell.x + ux * sx;\n        const wy = cell.y + uy * sy;\n        const pIdx = idxs[s * PER_SEG + k];\n        const p = particles[pIdx];\n        if (lit) {\n          // deterministic perpendicular spread for even spacing\n          const dxs = b[0] - a[0], dys = b[1] - a[1];\n          const len = Math.hypot(dxs, dys) || 1;\n          const px = -dys / len, py = dxs / len;\n          // 7 rows of perpendicular spread keeps the bar thick despite tiny grains\n          const perpAmt = ((k % 7) - 3) * 1.35;\n          p.tx = wx + px * perpAmt;\n          p.ty = wy + py * perpAmt;\n          p.live = true;\n        } else {\n          // reservoir: hidden far above the canvas (off-screen)\n          // so they don't show. Use far-above point.\n          p.tx = cell.x + cell.w / 2 + (Math.random() - 0.5) * 8;\n          p.ty = -200 - Math.random() * 200;\n          p.live = false;\n        }\n      }\n    }\n  }\n\n  function setColonTargets(ci) {\n    const cell = cellPositions[ci];\n    const idxs = cellParticleIdx[ci];\n    const cx = cell.x + cell.w / 2;\n    const dotR = cell.w * 0.32;\n    const ys = [cell.y + cell.h * 0.33, cell.y + cell.h * 0.67];\n    for (let d = 0; d < 2; d++) {\n      for (let k = 0; k < PER_DOT; k++) {\n        const a = (k / PER_DOT) * Math.PI * 2 + d * 0.7;\n        const r = dotR * (0.2 + 0.55 * Math.random());\n        const p = particles[idxs[d * PER_DOT + k]];\n        p.tx = cx + Math.cos(a) * r;\n        p.ty = ys[d] + Math.sin(a) * r;\n        p.live = true;\n      }\n    }\n  }\n\n  let lastStamp = '';\n  function timeStamp() {\n    const d = new Date();\n    return [\n      String(d.getHours()).padStart(2, '0'),\n      String(d.getMinutes()).padStart(2, '0'),\n      String(d.getSeconds()).padStart(2, '0'),\n    ].join('');\n  }\n\n  function rebuildAllTargets() {\n    const stamp = timeStamp();\n    // map: slots = [d,d,:,d,d,:,d,d] → digit chars [0,1,_,2,3,_,4,5]\n    const digitChars = stamp.split('');\n    let di = 0;\n    for (let ci = 0; ci < SLOTS.length; ci++) {\n      if (SLOTS[ci] === 'd') {\n        setDigitTargets(ci, digitChars[di++]);\n      } else {\n        setColonTargets(ci);\n      }\n    }\n  }\n\n  // ───────── interaction ─────────\n  const mouse = { x: -9999, y: -9999, px: -9999, py: -9999, vx: 0, vy: 0, inside: true };\n  const pulses = [];\n  let mode = 'fluid';   // 'solid' | 'fluid'\n\n  // toggle\n  const toggleEl = document.getElementById('toggle');\n  const modeLabel = document.getElementById('modeLabel');\n  function setMode(m) {\n    mode = m;\n    toggleEl.classList.toggle('solid', m === 'solid');\n    toggleEl.classList.toggle('fluid', m === 'fluid');\n    modeLabel.textContent = m === 'fluid' ? 'FLUID mode' : 'SOLID mode';\n    document.getElementById('visc').textContent = m === 'fluid' ? '0.86' : '0.62';\n    // pulse on toggle\n    pulses.push({ x: W / 2, y: H * 0.42, t: 0, strength: 1.6, speed: 9 });\n  }\n  setMode('fluid');\n  toggleEl.addEventListener('click', (e) => {\n    // determine which side was clicked\n    const r = toggleEl.getBoundingClientRect();\n    const half = r.left + r.width / 2;\n    setMode(e.clientX < half ? 'solid' : 'fluid');\n  });\n\n  // ───────── physics loop ─────────\n  let lastT = 0;\n  let lastSecond = -1;\n  function frame(t) {\n    const dt = Math.min(40, t - lastT) || 16;\n    lastT = t;\n\n    // tick time\n    const stamp = timeStamp();\n    if (stamp !== lastStamp) {\n      const minuteChanged = lastStamp.slice(0, 4) !== stamp.slice(0, 4);\n      const hourChanged = lastStamp.slice(0, 2) !== stamp.slice(0, 2);\n      lastStamp = stamp;\n      rebuildAllTargets();\n      if (minuteChanged) {\n        pulses.push({ x: W / 2, y: H * 0.42, t: 0, strength: 1.4, speed: 12 });\n      }\n      if (hourChanged) {\n        pulses.push({ x: W / 2, y: H * 0.42, t: 0, strength: 2.0, speed: 14 });\n      }\n    }\n\n    // mouse velocity\n    mouse.vx = mouse.x - mouse.px;\n    mouse.vy = mouse.y - mouse.py;\n    mouse.px = mouse.x;\n    mouse.py = mouse.y;\n\n    // field strength (closeness to nearest digit center)\n    let nearestD = 9999;\n    for (const c of cellPositions) {\n      if (c.kind !== 'digit') continue;\n      const cx = c.x + c.w / 2, cy = c.y + c.h / 2;\n      const d = Math.hypot(mouse.x - cx, mouse.y - cy);\n      if (d < nearestD) nearestD = d;\n    }\n    const fstr = Math.max(0, 1 - nearestD / 400);\n    document.getElementById('fstr').textContent = fstr.toFixed(2);\n\n    // tuning per mode\n    const tune = mode === 'fluid'\n      ? { spring: 0.022, damp: 0.91, jitter: 2.6, mouseRad: 520, mouseF: 26, motionAmp: 0.22 }\n      : { spring: 0.18, damp: 0.6, jitter: 0.2, mouseRad: 200, mouseF: 4.0, motionAmp: 0.04 };\n\n    const time = t / 1000;\n    for (let i = 0; i < particles.length; i++) {\n      const p = particles[i];\n\n      // organic noise (only in fluid mode is it big)\n      const nAmp = p.live ? tune.jitter : 0;\n      const nx = Math.cos(time * p.spd + p.ph) * nAmp;\n      const ny = Math.sin(time * p.spd * 1.13 + p.ph * 1.3) * nAmp;\n\n      // spring to target\n      const dx = (p.tx + nx) - p.x;\n      const dy = (p.ty + ny) - p.y;\n      p.vx += dx * tune.spring;\n      p.vy += dy * tune.spring;\n\n      // cursor magnetism — only on live particles\n      if (p.live) {\n        const mdx = mouse.x - p.x;\n        const mdy = mouse.y - p.y;\n        const md = Math.hypot(mdx, mdy) + 0.001;\n        if (md < tune.mouseRad) {\n          const f = 1 - md / tune.mouseRad;\n          const force = f * f * tune.mouseF;\n          p.vx += (mdx / md) * force;\n          p.vy += (mdy / md) * force;\n          // turbulence from rapid motion\n          p.vx += mouse.vx * tune.motionAmp * f;\n          p.vy += mouse.vy * tune.motionAmp * f;\n        }\n      }\n\n      // pulse waves\n      for (let q = 0; q < pulses.length; q++) {\n        const pl = pulses[q];\n        const cdx = p.x - pl.x, cdy = p.y - pl.y;\n        const cd = Math.hypot(cdx, cdy);\n        const wave = pl.t * pl.speed * 22;\n        const band = Math.abs(cd - wave);\n        if (band < 40 && cd > 0.001) {\n          const k = (1 - band / 40) * (1 - pl.t) * pl.strength * 9;\n          p.vx += (cdx / cd) * k;\n          p.vy += (cdy / cd) * k;\n        }\n      }\n\n      p.vx *= tune.damp;\n      p.vy *= tune.damp;\n      p.x += p.vx;\n      p.y += p.vy;\n    }\n\n    // tick pulses\n    for (let q = pulses.length - 1; q >= 0; q--) {\n      pulses[q].t += dt / 800;\n      if (pulses[q].t > 1.2) pulses.splice(q, 1);\n    }\n\n    render();\n    requestAnimationFrame(frame);\n  }\n\n  // ───────── render ─────────\n  function render() {\n    ctx.clearRect(0, 0, W, H);\n\n    // soft contact shadow under digits\n    ctx.fillStyle = 'rgba(0,0,0,0.05)';\n    for (const c of cellPositions) {\n      if (c.kind !== 'digit') continue;\n      ctx.beginPath();\n      ctx.ellipse(c.x + c.w / 2, c.y + c.h + 18, c.w * 0.55, 8, 0, 0, Math.PI * 2);\n      ctx.fill();\n    }\n\n    // body pass — pure jet black ferrofluid\n    for (let i = 0; i < particles.length; i++) {\n      const p = particles[i];\n      if (p.y < -50) continue;   // hidden reservoir\n      const r = p.r;\n      const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r);\n      g.addColorStop(0, 'rgba(0,0,0,1)');\n      g.addColorStop(0.6, 'rgba(0,0,0,0.97)');\n      g.addColorStop(1, 'rgba(0,0,0,0)');\n      ctx.fillStyle = g;\n      ctx.beginPath();\n      ctx.arc(p.x, p.y, r, 0, Math.PI * 2);\n      ctx.fill();\n    }\n  }\n\n  // ───────── events ─────────\n  const magnet = document.getElementById('magnet');\n  window.addEventListener('mousemove', (e) => {\n    mouse.x = e.clientX;\n    mouse.y = e.clientY;\n    magnet.style.left = e.clientX + 'px';\n    magnet.style.top = e.clientY + 'px';\n  });\n  window.addEventListener('mousedown', (e) => {\n    pulses.push({ x: e.clientX, y: e.clientY, t: 0, strength: 1.5, speed: 9 });\n    magnet.classList.add('down');\n  });\n  window.addEventListener('mouseup', () => {\n    magnet.classList.remove('down');\n  });\n  window.addEventListener('touchmove', (e) => {\n    if (!e.touches[0]) return;\n    const t = e.touches[0];\n    mouse.x = t.clientX; mouse.y = t.clientY;\n    magnet.style.left = t.clientX + 'px';\n    magnet.style.top = t.clientY + 'px';\n  }, { passive: true });\n  window.addEventListener('touchstart', (e) => {\n    if (!e.touches[0]) return;\n    const t = e.touches[0];\n    pulses.push({ x: t.clientX, y: t.clientY, t: 0, strength: 1.5, speed: 9 });\n  }, { passive: true });\n  window.addEventListener('resize', sizeCanvas);\n\n  // init\n  sizeCanvas();\n  rebuildAllTargets();\n  // boot pulse\n  setTimeout(() => pulses.push({ x: W / 2, y: H * 0.42, t: 0, strength: 1.7, speed: 10 }), 200);\n  requestAnimationFrame(frame);\n})();\n<\u002Fscript>\n\n\n<\u002Fbody><\u002Fhtml>"
+  </script>
+</body>
+</html>
